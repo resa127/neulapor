@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Login Sistem Laporan</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+/* BOX LOGIN */
+.login-box{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding:30px;
+    border-radius:15px;
+    width:350px;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+
+    /* animasi masuk */
+    opacity:0;
+    transform: translateY(40px);
+    animation: fadeSlide 0.8s ease forwards;
+}
+
+/* animasi */
+@keyframes fadeSlide{
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+input{
+    background: rgba(255,255,255,0.1) !important;
+    border:none !important;
+    color:white !important;
+}
+
+input::placeholder{
+    color:#cbd5e1;
+}
+
+.btn-login{
+    background:#ef4444;
+    border:none;
+    transition:0.3s;
+}
+
+.btn-login:hover{
+    background:#dc2626;
+    transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h3 class="text-center mb-4">🔐 LOGIN SISTEM</h3>
+
+<form action="login.php" method="POST">
+
+    <input type="text" name="username" class="form-control mb-3" placeholder="Username" required>
+
+    <input type="password" name="password" class="form-control mb-3" placeholder="Password" required>
+
+    <button class="btn btn-login w-100">Login</button>
+
+</form>
+
+<!-- link register -->
+<p class="text-center mt-3">
+    Belum punya akun? 
+    <a href="register.html" style="color:#38bdf8;">Daftar</a>
+</p>
+
+</div>
+
+</body>
+</html>

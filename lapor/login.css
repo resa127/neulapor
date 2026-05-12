@@ -1,0 +1,54 @@
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+/* LOGIN BOX */
+.login-box{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding:30px;
+    border-radius:15px;
+    width:350px;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+
+    /* ANIMASI MASUK */
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeSlide 0.8s ease forwards;
+}
+
+/* KEYFRAME ANIMASI */
+@keyframes fadeSlide{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* INPUT STYLE */
+input{
+    background: rgba(255,255,255,0.1) !important;
+    border:none !important;
+    color:white !important;
+}
+
+input::placeholder{
+    color:#cbd5e1;
+}
+
+/* BUTTON */
+.btn-login{
+    background:#ef4444;
+    border:none;
+    transition:0.3s;
+}
+
+.btn-login:hover{
+    background:#dc2626;
+    transform: scale(1.03);
+}
